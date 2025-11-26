@@ -1,0 +1,30 @@
+# Virtualenv
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Données / modèles / résultats YOLO
+data/
+datasets/
+runs/
+models/
+weights/
+results/
+
+# Fichiers lourds (vidéos, modèles)
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.pt
+*.pth
+*.h5
+*.onnx
+
